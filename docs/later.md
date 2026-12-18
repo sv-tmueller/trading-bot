@@ -1,0 +1,1 @@
+- [#675](https://github.com/sv-tmueller/trading-bot/issues/675) Review paper trading risk sizing and the notional cap before changing limits
